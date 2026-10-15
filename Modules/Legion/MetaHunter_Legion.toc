@@ -1,0 +1,10 @@
+## Interface: 120105
+## Title: Meta Hunter: Legion
+## Notes: Legion achievement data for Meta Hunter. Loaded on demand -- not meant to be enabled or run standalone.
+## Author: Earthenmist
+## Version: 2.4.3-Release
+## IconTexture: Interface\AddOns\MetaHunter\Media\MetaHunterLogo
+## Dependencies: MetaHunter
+## LoadOnDemand: 1
+
+Legion.lua
